@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATOM CLUB — Planes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #111;
+      border-bottom: 3px solid #ff0000;
+    }
+    h1 {
+      margin: 0;
+      color: #ff0000;
+      font-size: 2.6rem;
+      font-weight: bold;
+    }
+    h2 {
+      color: #ff0000;
+      margin-top: 0;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .plans-grid { max-width: 900px; margin: 0 auto; display: grid; gap: 24px; }
+    @media (min-width: 768px) { .plans-grid { grid-template-columns: repeat(3, 1fr); } }
+    .plan-popular { border-width: 3px; box-shadow: 0 0 18px rgba(255,0,0,0.4); }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background:#ff0000; color:#fff; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom:8px; }
+    .plan {
+      border: 2px solid #ff0000;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 30px;
+      background-color: #111;
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #ff0000;
+      margin-top: 10px;
+      margin-bottom: 15px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background-color: #ff0000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ATOM CLUB<br>By Omar Rivas</h1>
+  </header>
+
+  <div class="container">
+
+    <div class="plans-grid">
+
+      <div class="plan">
+      <h2>PLAN BÁSICO</h2>
+      <p class="price">$3000 / mes</p>
+      <ul>
+        <li>Evaluación inicial</li>
+        <li>1 sesión presencial u online de regalo por mes</li>
+        <li>Plan de entrenamiento mensual</li>
+        <li>Plan nutricional básico (opcional +$800)</li>
+        <li>Ajuste mensual incluido</li>
+        <li>Soporte WhatsApp limitado</li>
+      </ul>
+      <a href="#" class="btn">Quiero este plan</a>
+    </div>
+
+    <div class="plan plan-popular">
+      <div class="tag">Más elegido</div>
+      <h2>PLAN INTERMEDIO</h2>
+      <p class=\"price\">\$7500 primer mes<br>\$6000 / mes después</p>
+      <ul>
+        <li>Todo lo del Plan Básico</li>
+        <li>15 clases mensuales</li>
+        <li>Corrección semanal</li>
+        <li>Planilla de progreso</li>
+        <li>Ajuste mensual</li>
+        <li>Soporte WhatsApp moderado</li>
+      </ul>
+      <a href="#" class="btn">Elegir Intermedio</a>
+    </div>
+
+    <div class="plan">
+      <h2>PLAN PREMIUM</h2>
+      <p class="price">$9000 primer mes<br>$7500 / mes después</p>
+      <ul>
+        <li>Evaluación completa</li>
+        <li>Plan + mini nutricional</li>
+        <li>20 clases mensuales</li>
+        <li>Ajuste semanal</li>
+        <li>Soporte 24/7</li>
+        <li>Revisión técnica por video</li>
+      </ul>
+      <a href="#" class="btn">Quiero el Premium</a>
+        </div>
+
+  </div>
+
+  <footer>
+    © 2025 ATOM CLUB — Entrenamiento Profesional by Omar Rivas
+  </footer>
+</body>
+</html>
